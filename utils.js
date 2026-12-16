@@ -29,3 +29,21 @@ const filterStudents = (students, minScore) => {
 };
 
 console.log("Filtered students:", filterStudents(students, 80));
+
+// Milestone 3: Average score
+const averageScore = (students) => {
+    if (students.length === 0) {
+        return 0;
+    }
+
+    const scores = students.map(s => s.score);
+
+    const total = scores.reduce((sum, n) => sum + n, 0);
+
+    const average = total / students.length;
+
+    return Number(average.toFixed(2));
+};
+
+console.log("Average:", averageScore(students));
+console.log("Empty average:", averageScore([]));
