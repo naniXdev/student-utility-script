@@ -47,3 +47,13 @@ const averageScore = (students) => {
 
 console.log("Average:", averageScore(students));
 console.log("Empty average:", averageScore([]));
+
+// Milestone 4: Search students by name
+const searchByName = (students, query) => {
+    return students.filter(s =>
+        s.name.toLowerCase().includes(query.toLowerCase())
+    );
+};
+
+console.log("Search sam:", searchByName(students, "sam"));
+console.log("Search HAN:", searchByName(students, "HAN"));
