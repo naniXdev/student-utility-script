@@ -22,3 +22,10 @@ const calculateGrade = (score) => {
 };
 
 console.log("Grade:", calculateGrade(85));
+
+// Milestone 2: Filter students
+const filterStudents = (students, minScore) => {
+    return students.filter(s => s.score >= minScore);
+};
+
+console.log("Filtered students:", filterStudents(students, 80));
