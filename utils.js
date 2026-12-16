@@ -57,3 +57,27 @@ const searchByName = (students, query) => {
 
 console.log("Search sam:", searchByName(students, "sam"));
 console.log("Search HAN:", searchByName(students, "HAN"));
+
+// Milestone 5: Student summary
+const getSummary = (students) => {
+    if (students.length === 0) {
+        return {
+            total: 0,
+            average: 0,
+            highest: 0,
+            lowest: 0
+        };
+    }
+
+    const scores = students.map(s => s.score);
+
+    return {
+        total: students.length,
+        average: averageScore(students),
+        highest: Math.max(...scores),
+        lowest: Math.min(...scores)
+    };
+};
+
+console.log("Student summary:", getSummary(students));
+console.log("Empty summary:", getSummary([]));
